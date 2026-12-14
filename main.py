@@ -1,22 +1,14 @@
 import os
 
-LINE = "At 3%, Raka, I powered 47 Miso videos ignoring you and one unsent 'I need help' draft, 19 days old. Wondering why nobody replies?"
+ENTRY = "At 3%, I was Bima's flashlight through his 14-minute charger hunt. It was in his other hand. He's the drained one."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    try:
-        os.chmod("/output", 0o755)
-    except OSError:
-        pass
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    try:
-        os.chmod(path, 0o644)
-    except OSError:
-        pass
-    print(LINE)
+        f.write(ENTRY)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
