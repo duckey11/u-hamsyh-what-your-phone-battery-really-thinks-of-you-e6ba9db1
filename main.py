@@ -1,13 +1,14 @@
 import os
 
-ENTRY = "At 3%, I was Bima's flashlight through his 14-minute charger hunt. It was in his other hand. He's the drained one."
+LINE = "I watched Rizky text 'on my way' 63 times from his pillow; tonight at 9 percent, I finally died before he did."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
+    os.chmod("/output", 0o755)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(LINE)
     os.chmod(path, 0o644)
 
 
